@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body style="background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20220112/pngtree-glass-morphim-effect-registration-banner-with-gradient-blue-image_934693.jpg'); background-size: cover;">
+
+<h2>User Registration</h2>
+<form action="registration" method="post" th:object="${userLogin}">
+    <div>
+        <label for="userName">UserName:</label>
+        <input type="text" id="username" name="userName" th:field="*{userName}" required>
+        <pre></pre>
+    </div>
+    <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" th:field="*{password}" required>
+        <pre></pre>
+    </div>
+    <div>
+        <label >role:</label>
+        <input type="text" id="color" name="role" th:field="*{role}">
+        <pre></pre>
+    </div>
+    <div>
+        <label >Phone Number:</label><br>
+        <input type="number" id="phNumber" name="phno" th:field="*{phno}" required><br>
+    </div>
+
+    <div>
+        <input type="submit" value="Register">
+    </div>
+</form>
+<a href = "${pageContext.request.contextPath}/api/loginForm">
+    <input type="submit" value="Login">
+</a>
+</body>
+</html>
